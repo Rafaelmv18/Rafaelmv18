@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Rafael Mascarenhas 👋</h1>
+<h1 align="center">Olá, eu sou o Rafael Mascarenhas Venas 👋</h1>
 <h3 align="center">Desenvolvedor Full-Stack e Mobile</h3>
 
 <p align="center">
@@ -71,13 +71,6 @@
 | 🏋️ **Spike Gym** · [código](https://github.com/Rafaelmv18/Site_Academia) | Gestão de academias: alunos agendam aulas e renovam a matrícula; a administração controla cadastros e gera relatórios. | PHP, JavaScript, SQL |
 
 👉 Veja todos no meu [portfólio](https://portfolio-theta-six-qqmcyjaaap.vercel.app).
-
-## 📊 Estatísticas
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rafaelmv18&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&include_all_commits=true" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafaelmv18&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
-</p>
 
 ---
 
